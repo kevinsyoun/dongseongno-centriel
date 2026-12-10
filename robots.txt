@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kevinsyoun.github.io/dongseongno-centriel/sitemap.xml
