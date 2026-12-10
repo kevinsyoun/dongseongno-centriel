@@ -139,6 +139,8 @@ tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .tbl--wide table{min-width:520px}
 .tbl--area table{min-width:600px}
+.tbl--area thead th:first-child{width:12%}
+.tbl--area tbody th{width:12%}
 .tbl--dist table{min-width:440px}
 .tbl--dist td:last-child{text-align:right;white-space:nowrap;color:var(--navy);font-weight:700;font-variant-numeric:tabular-nums}
 .tbl--dist td:first-child{white-space:nowrap;color:var(--muted);font-weight:700}
@@ -206,7 +208,10 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:now
 .hours li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dashed var(--line)}
 .hours li:last-child{border-bottom:0}
 .hours b{color:var(--navy);font-weight:800}
-.map-card{background:var(--navy);color:#cfdaea;border-radius:14px;padding:26px 24px;display:flex;flex-direction:column;gap:12px;justify-content:space-between}
+.map-card{background:var(--navy);color:#cfdaea;border-radius:14px;padding:26px 24px;display:flex;flex-direction:column;gap:16px;justify-content:flex-start}
+.map-card .mini-list{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:13.5px;color:#cfdaea}
+.map-card .mini-list li{position:relative;padding-left:16px}
+.map-card .mini-list li::before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--gold)}
 .map-card h3{color:#fff;font-size:19px;font-weight:800}
 .map-card p{margin:0;font-size:13.5px;color:#b9cae0;line-height:1.75}
 .map-card .addr{font-size:14.5px;color:#fff;font-weight:700;line-height:1.6}
@@ -502,7 +507,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold-dp);outline-of
       </div>
     </div>
 
-    <figure class="pic" style="margin-top:30px">
+    <figure class="pic" style="margin-top:30px;max-width:760px;margin-left:auto;margin-right:auto">
       <img src="images/siteplan.jpg" width="868" height="907" loading="lazy" alt="더샵 동성로 센트리엘 단지배치도 — 101동·102동·103동 및 동호수 배치">
       <figcaption>단지배치도 · 101동·102동·103동 (1호 5~49F, 2호 6~49F, 3호 5~49F)</figcaption>
     </figure>
@@ -711,6 +716,11 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold-dp);outline-of
           <h3>방문예약 신청</h3>
           <p>성함과 연락처, 관심 타입, 방문 희망일을 남겨 주시면 담당자가 확인 후 연락드립니다.</p>
         </div>
+        <ul class="mini-list">
+          <li>전화 예약 후 방문 — 담당자가 확인하여 시간을 안내합니다</li>
+          <li>잔여 세대와 층·향, 공급금액을 함께 확인</li>
+          <li>계약 조건과 일정 상담</li>
+        </ul>
         <p class="addr">대구광역시 중구 공평동 58-1번지 일원<br><span style="font-weight:500;color:#b9cae0">더샵 동성로 센트리엘 사업지</span></p>
         <button type="button" class="btn btn-gold" id="visitOpenBtn2" style="align-self:flex-start">방문예약 신청서 작성</button>
       </div>
