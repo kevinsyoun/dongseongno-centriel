@@ -15,11 +15,17 @@ GitHub Pages(`main` 브랜치 루트)로 배포됩니다.
 | `images/hero.jpg` | 메인 야간 조감도(제공 자료에서 추출) |
 | `images/overview.jpg` | 단지 항공 조감도 |
 | `images/exterior.jpg` | 외관 조감도 |
+| `images/prestige.jpg` | 프레스티지 라이프(VALUE 01~04, 2026-12-23 추가) |
 | `images/location.jpg` | 위치도(반경 500m·1km) |
-| `images/siteplan.jpg` | 단지배치도(101~103동) |
-| `images/community.jpg` | 4층 주민공동시설 구성도 |
-| `images/plan-84a.jpg` / `plan-84b.jpg` | 84A·84B 평면도 |
+| `images/location-wide.jpg` | 광역 입지 위치도(2026-12-23 추가) |
 | `images/park.jpg` | 2.28기념중앙공원 리뉴얼 조감도 |
+| `images/site-plan.jpg` | 단지 배치도(101~103동, 2026-12-23 추가) |
+| `images/siteplan.jpg` | 단지배치도(101~103동, 구 버전·미사용) |
+| `images/dong-ho.jpg` | 동호수 배치도(2026-12-23 추가) |
+| `images/landscape.jpg` | 조경 4컷(2026-12-23 추가) |
+| `images/community.jpg` | 커뮤니티 4F 구성도(2026-12-23 추가) |
+| `images/community-4f-diagram.jpg` | 커뮤니티 4F 구성도(구 버전·미사용) |
+| `images/plan-84a.jpg` / `plan-84b.jpg` | 84A·84B 확장형 평면도(2026-12-23 교체) |
 
 이미지는 「241001 더샵 동성로 센트리엘 교육자료」 PDF에 포함된 원본 이미지를 추출해 사용했습니다.
 
