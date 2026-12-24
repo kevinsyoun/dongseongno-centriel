@@ -4,7 +4,7 @@
 GitHub Pages(`main` 브랜치 루트)로 배포됩니다.
 
 - 주소: https://kevinsyoun.github.io/dongseongno-centriel/
-- 상담 전화: 010-4698-7019 (`tel:01046987019`)
+- 상담 전화: 1551-7012 (`tel:15517012`)
 - 방문예약 폼: FormSubmit → ysm30000@naver.com
 
 ## 구성
